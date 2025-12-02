@@ -1,0 +1,5 @@
+/Users/bobby/Desktop/Semester_3/Rechnernetze/PRAXIS_1/build/CMakeFiles/webserver.dir
+/Users/bobby/Desktop/Semester_3/Rechnernetze/PRAXIS_1/build/CMakeFiles/package.dir
+/Users/bobby/Desktop/Semester_3/Rechnernetze/PRAXIS_1/build/CMakeFiles/package_source.dir
+/Users/bobby/Desktop/Semester_3/Rechnernetze/PRAXIS_1/build/CMakeFiles/edit_cache.dir
+/Users/bobby/Desktop/Semester_3/Rechnernetze/PRAXIS_1/build/CMakeFiles/rebuild_cache.dir
